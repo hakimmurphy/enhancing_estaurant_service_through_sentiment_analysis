@@ -80,6 +80,11 @@ The dataset contains:
 
 ---
 
+## 📄 License
+MIT
+
+---
+
 ## 🙋‍♂️ Author
 
 Hakim Murphy
